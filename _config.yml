@@ -1,0 +1,3 @@
+exclude:
+  - payments-integration
+  - wishlist-worker
